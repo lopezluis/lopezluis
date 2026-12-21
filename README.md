@@ -19,16 +19,18 @@
   <img src="dotnet10cuadrado.svg" alt="Desarrollo .NET 10.0.405" width="260" />
   <img src="desarrolloCS14.svg" alt="C# 14" width="260" />
   <img src="compilacionMSBuild18.svg" alt="MSBuild 18.9.25" width="260" />
-  <img src="construccionSDK10.svg" alt="SDK 10.0.405" width="260" />
 </p>
 <p align="center">
+  <img src="construccionSDK10.svg" alt="SDK 10.0.405" width="260" />
   <img src="desarrolloHTML5.svg" alt="HTML 5" width="260" />
   <img src="desarrolloCSS3.svg" alt="CSS 3" width="260" />
-  <img src="desarrolloJavaScriptV8.svg" alt="JavaScript V8" width="260" />
-  <img src="autotesteoDesarrollo.svg" alt="Capacidades Autotesteo y Puesta en Producción" width="260" />
 </p>
 <p align="center">
+  <img src="desarrolloJavaScriptV8.svg" alt="JavaScript V8" width="260" />
+  <img src="autotesteoDesarrollo.svg" alt="Capacidades Autotesteo y Puesta en Producción" width="260" />
   <img src="documentacionMarkDownPandoc.svg" alt="Documentación Markdown" width="260" />
+</p>
+<p align="center">
   <img src="despliegueProduccion.svg" alt="Despliegue a Producción" width="260" />
   <img src="entornoDebian13.svg" alt="Debian 13.8" width="260" />
 </p>
