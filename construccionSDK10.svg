@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 540" width="540" height="540" role="img" aria-label="Construcción con .NET SDK versión 10 sobre Debian 13.8" style="display:block;max-width:100%;height:auto;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+    <defs>
+        <!-- Fondo degradado púrpura .NET y violeta eléctrico -->
+        <linearGradient id="bgSdk10" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#311068"/>
+            <stop offset="52%" stop-color="#512BD4"/>
+            <stop offset="100%" stop-color="#7C3AED"/>
+        </linearGradient>
+
+        <!-- Brillos radiales suaves -->
+        <radialGradient id="glowSdk10A" cx="85%" cy="18%" r="48%">
+            <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.5"/>
+            <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="glowSdk10B" cx="15%" cy="88%" r="52%">
+            <stop offset="0%" stop-color="#C084FC" stop-opacity="0.45"/>
+            <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+        </radialGradient>
+
+        <!-- Fondo de la ventana de terminal -->
+        <linearGradient id="editorBgSdk10" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#130E24" stop-opacity="0.96"/>
+            <stop offset="100%" stop-color="#0A0714" stop-opacity="0.98"/>
+        </linearGradient>
+
+        <!-- Insignia blanca para destacar los 4 colores de Microsoft -->
+        <linearGradient id="badgeMs" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFFFFF"/>
+            <stop offset="100%" stop-color="#F1F5F9"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Lienzo base -->
+    <rect x="0" y="0" width="540" height="540" rx="32" fill="url(#bgSdk10)"/>
+    <rect x="0" y="0" width="540" height="540" rx="32" fill="url(#glowSdk10A)"/>
+    <rect x="0" y="0" width="540" height="540" rx="32" fill="url(#glowSdk10B)"/>
+
+    <!-- Geometría sutil -->
+    <circle cx="475" cy="72" r="92" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+    <circle cx="475" cy="72" r="62" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <circle cx="65" cy="485" r="85" fill="#FFFFFF" fill-opacity="0.06"/>
+
+    <!-- Cabecera -->
+    <g transform="translate(36, 36)">
+        <!-- Insignia con logotipo de Microsoft -->
+        <rect x="0" y="0" width="84" height="84" rx="22" fill="url(#badgeMs)" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.5"/>
+        <g transform="translate(21, 21)">
+            <rect x="0" y="0" width="19.5" height="19.5" rx="2" fill="#F25022"/>
+            <rect x="22.5" y="0" width="19.5" height="19.5" rx="2" fill="#7FBA00"/>
+            <rect x="0" y="22.5" width="19.5" height="19.5" rx="2" fill="#00A4EF"/>
+            <rect x="22.5" y="22.5" width="19.5" height="19.5" rx="2" fill="#FFB900"/>
+        </g>
+
+        <!-- Título y subtítulo -->
+        <text x="104" y="34" fill="#FFFFFF" font-size="25.5" font-weight="800" letter-spacing="-0.3">Construcción SDK 10</text>
+        <text x="104" y="60" fill="#EDE9FE" font-size="14.5" font-weight="500">Herramientas CLI · Compilación multiplataforma</text>
+
+        <!-- Píldoras -->
+        <rect x="104" y="70" width="114" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.18"/>
+        <text x="161" y="86" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">.NET SDK 10</text>
+
+        <rect x="226" y="70" width="110" height="24" rx="12" fill="#D70A53" fill-opacity="0.9"/>
+        <text x="281" y="86" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">Debian 13.8</text>
+    </g>
+
+    <!-- Ventana de terminal -->
+    <g transform="translate(36, 154)">
+        <rect x="0" y="0" width="468" height="292" rx="20" fill="url(#editorBgSdk10)" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5"/>
+        <path d="M 0 20 Q 0 0 20 0 L 448 0 Q 468 0 468 20 L 468 48 L 0 48 Z" fill="#1E1638"/>
+        <line x1="0" y1="48" x2="468" y2="48" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
+
+        <!-- Pingüino Debian -->
+        <g transform="translate(16, 9)">
+            <ellipse cx="15" cy="17" rx="10" ry="12" fill="#111827" stroke="#94A3B8" stroke-width="1"/>
+            <ellipse cx="15" cy="18.5" rx="6.5" ry="8.5" fill="#F8FAFC"/>
+            <circle cx="12.5" cy="10.5" r="2" fill="#FFFFFF"/>
+            <circle cx="17.5" cy="10.5" r="2" fill="#FFFFFF"/>
+            <circle cx="12.8" cy="10.5" r="1" fill="#0F172A"/>
+            <circle cx="17.2" cy="10.5" r="1" fill="#0F172A"/>
+            <polygon points="12.5,13 17.5,13 15,16" fill="#F59E0B"/>
+            <ellipse cx="11.5" cy="28.5" rx="3.2" ry="1.6" fill="#F59E0B"/>
+            <ellipse cx="18.5" cy="28.5" rx="3.2" ry="1.6" fill="#F59E0B"/>
+            <circle cx="26" cy="8" r="4.5" fill="#D70A53"/>
+            <path d="M 26 6.2 C 27.5 6.2, 28 8.5, 26.2 9.3 C 24.8 9.8, 24.3 8, 25.5 7.4" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round"/>
+        </g>
+
+        <!-- Leyenda de barra -->
+        <text x="56" y="29" fill="#DDD6FE" font-size="13.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">dotnet-cli - .NET SDK 10</text>
+        <circle cx="446" cy="24" r="5" fill="#10B981"/>
+
+        <!-- Comandos de construcción con el SDK -->
+        <g font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+            <text x="24" y="88">
+                <tspan fill="#34D399" font-weight="700">dev@debian</tspan>
+                <tspan fill="#94A3B8">:</tspan>
+                <tspan fill="#38BDF8" font-weight="700">~/app</tspan>
+                <tspan fill="#E2E8F0">$ dotnet --version</tspan>
+            </text>
+            <text x="24" y="116" fill="#C4B5FD" font-weight="700">10.0.405</text>
+
+            <text x="24" y="152">
+                <tspan fill="#34D399" font-weight="700">dev@debian</tspan>
+                <tspan fill="#94A3B8">:</tspan>
+                <tspan fill="#38BDF8" font-weight="700">~/app</tspan>
+                <tspan fill="#E2E8F0">$ dotnet publish -c Release \</tspan>
+            </text>
+            <text x="44" y="180" fill="#E2E8F0">  -r linux-x64 --self-contained</text>
+
+            <text x="24" y="216" fill="#34D399" font-weight="700">✔ Compilación correcta (0 advertencias)</text>
+            <text x="24" y="246" fill="#94A3B8" font-size="13">// Binario nativo listo en bin/Release/net10.0</text>
+        </g>
+    </g>
+
+    <!-- Pie -->
+    <g transform="translate(36, 468)">
+        <rect x="0" y="0" width="468" height="38" rx="12" fill="#130E24" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+        <text x="18" y="24" fill="#F5F3FF" font-size="13" font-weight="600">GNU/Linux · Debian 13.8 (Trixie)</text>
+        <text x="450" y="24" text-anchor="end" fill="#7DD3FC" font-size="13" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">dotnet SDK 10 · linux-x64</text>
+    </g>
+</svg>

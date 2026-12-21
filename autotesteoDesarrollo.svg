@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 540" width="540" height="540" role="img" aria-label="Capacidades de autotesteo de desarrollos sobre Debian 13.8" style="display:block;max-width:100%;height:auto;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+    <defs>
+        <!-- Fondo degradado verde bosque y esmeralda brillante -->
+        <linearGradient id="bgTest" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#052E16"/>
+            <stop offset="52%" stop-color="#047857"/>
+            <stop offset="100%" stop-color="#10B981"/>
+        </linearGradient>
+
+        <!-- Brillos radiales suaves -->
+        <radialGradient id="glowTest1" cx="85%" cy="18%" r="48%">
+            <stop offset="0%" stop-color="#A3E635" stop-opacity="0.5"/>
+            <stop offset="100%" stop-color="#A3E635" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="glowTest2" cx="15%" cy="88%" r="52%">
+            <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.45"/>
+            <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+        </radialGradient>
+
+        <!-- Fondo de la ventana de código -->
+        <linearGradient id="editorBgTest" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#0A1A14" stop-opacity="0.96"/>
+            <stop offset="100%" stop-color="#05100C" stop-opacity="0.98"/>
+        </linearGradient>
+
+        <!-- Insignia superior verde verificación -->
+        <linearGradient id="badgeTest" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#34D399"/>
+            <stop offset="100%" stop-color="#059669"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Lienzo base -->
+    <rect x="0" y="0" width="540" height="540" rx="32" fill="url(#bgTest)"/>
+    <rect x="0" y="0" width="540" height="540" rx="32" fill="url(#glowTest1)"/>
+    <rect x="0" y="0" width="540" height="540" rx="32" fill="url(#glowTest2)"/>
+
+    <!-- Geometría sutil -->
+    <circle cx="475" cy="72" r="92" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+    <circle cx="475" cy="72" r="62" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <circle cx="65" cy="485" r="85" fill="#FFFFFF" fill-opacity="0.06"/>
+
+    <!-- Cabecera -->
+    <g transform="translate(36, 36)">
+        <!-- Insignia escudo con marca de verificación -->
+        <rect x="0" y="0" width="84" height="84" rx="22" fill="url(#badgeTest)" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.5"/>
+        <path d="M 42 18 L 62 26 L 62 43 C 62 55 53 63 42 67 C 31 63 22 55 22 43 L 22 26 Z" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+        <polyline points="33,43 39,49 52,36" fill="none" stroke="#ECFDF5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <!-- Título y subtítulo -->
+        <text x="104" y="34" fill="#FFFFFF" font-size="25.5" font-weight="800" letter-spacing="-0.3">Autotesteo y Calidad</text>
+        <text x="104" y="60" fill="#D1FAE5" font-size="14.5" font-weight="500">Pruebas unitarias · Integración continua</text>
+
+        <!-- Píldoras -->
+        <rect x="104" y="70" width="124" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.18"/>
+        <text x="166" y="86" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">xUnit · Assert</text>
+
+        <rect x="236" y="70" width="110" height="24" rx="12" fill="#D70A53" fill-opacity="0.9"/>
+        <text x="291" y="86" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">Debian 13.8</text>
+    </g>
+
+    <!-- Ventana de código -->
+    <g transform="translate(36, 154)">
+        <rect x="0" y="0" width="468" height="292" rx="20" fill="url(#editorBgTest)" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5"/>
+        <path d="M 0 20 Q 0 0 20 0 L 448 0 Q 468 0 468 20 L 468 48 L 0 48 Z" fill="#102920"/>
+        <line x1="0" y1="48" x2="468" y2="48" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
+
+        <!-- Pingüino Debian -->
+        <g transform="translate(16, 9)">
+            <ellipse cx="15" cy="17" rx="10" ry="12" fill="#111827" stroke="#94A3B8" stroke-width="1"/>
+            <ellipse cx="15" cy="18.5" rx="6.5" ry="8.5" fill="#F8FAFC"/>
+            <circle cx="12.5" cy="10.5" r="2" fill="#FFFFFF"/>
+            <circle cx="17.5" cy="10.5" r="2" fill="#FFFFFF"/>
+            <circle cx="12.8" cy="10.5" r="1" fill="#0F172A"/>
+            <circle cx="17.2" cy="10.5" r="1" fill="#0F172A"/>
+            <polygon points="12.5,13 17.5,13 15,16" fill="#F59E0B"/>
+            <ellipse cx="11.5" cy="28.5" rx="3.2" ry="1.6" fill="#F59E0B"/>
+            <ellipse cx="18.5" cy="28.5" rx="3.2" ry="1.6" fill="#F59E0B"/>
+            <circle cx="26" cy="8" r="4.5" fill="#D70A53"/>
+            <path d="M 26 6.2 C 27.5 6.2, 28 8.5, 26.2 9.3 C 24.8 9.8, 24.3 8, 25.5 7.4" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round"/>
+        </g>
+
+        <!-- Leyenda de barra -->
+        <text x="56" y="29" fill="#A7F3D0" font-size="13.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">UsuarioTests.cs - dotnet test</text>
+        <circle cx="446" cy="24" r="5" fill="#10B981"/>
+
+        <!-- Números de línea -->
+        <g fill="#64748B" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="end">
+            <text x="32" y="88">1</text>
+            <text x="32" y="118">2</text>
+            <text x="32" y="148">3</text>
+            <text x="32" y="178">4</text>
+            <text x="32" y="208">5</text>
+            <text x="32" y="238">6</text>
+        </g>
+        <line x1="44" y1="68" x2="44" y2="256" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+        <!-- Código de prueba unitaria en C# -->
+        <g font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+            <text x="56" y="88">
+                <tspan fill="#94A3B8">[</tspan><tspan fill="#FACC15" font-weight="700">Fact</tspan><tspan fill="#94A3B8">]</tspan>
+            </text>
+            <text x="56" y="118">
+                <tspan fill="#C084FC" font-weight="700">public void</tspan>
+                <tspan fill="#38BDF8" font-weight="700"> Email_Valido</tspan>
+                <tspan fill="#E2E8F0">() {</tspan>
+            </text>
+            <text x="76" y="148">
+                <tspan fill="#C084FC" font-weight="700">var</tspan>
+                <tspan fill="#F8FAFC"> u = </tspan>
+                <tspan fill="#C084FC" font-weight="700">new</tspan>
+                <tspan fill="#38BDF8"> Usuario</tspan>
+                <tspan fill="#E2E8F0"> { Email = </tspan>
+                <tspan fill="#FB923C">"a@b.ar"</tspan>
+                <tspan fill="#E2E8F0"> };</tspan>
+            </text>
+            <text x="76" y="178">
+                <tspan fill="#38BDF8" font-weight="700">Assert</tspan>
+                <tspan fill="#E2E8F0">.</tspan>
+                <tspan fill="#FACC15">Contains</tspan>
+                <tspan fill="#E2E8F0">(</tspan>
+                <tspan fill="#FB923C">"@"</tspan>
+                <tspan fill="#E2E8F0">, u.Email);</tspan>
+            </text>
+            <text x="56" y="208" fill="#E2E8F0">}</text>
+            <text x="56" y="242" fill="#34D399" font-size="13" font-weight="700">✔ Superadas: 24/24 · Cobertura 100%</text>
+        </g>
+    </g>
+
+    <!-- Pie -->
+    <g transform="translate(36, 468)">
+        <rect x="0" y="0" width="468" height="38" rx="12" fill="#0A1A14" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+        <text x="18" y="24" fill="#ECFDF5" font-size="13" font-weight="600">GNU/Linux · Debian 13.8 (Trixie)</text>
+        <text x="450" y="24" text-anchor="end" fill="#6EE7B7" font-size="13" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">TDD · Unit &amp; Integration</text>
+    </g>
+</svg>

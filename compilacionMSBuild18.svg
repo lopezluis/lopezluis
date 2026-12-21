@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 540" width="540" height="540" role="img" aria-label="Compilación con MSBuild versión 18.9.25 sobre Debian 13.8" style="display:block;max-width:100%;height:auto;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+    <defs>
+        <!-- Fondo degradado azul acero e índigo -->
+        <linearGradient id="bgMsb" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#172554"/>
+            <stop offset="52%" stop-color="#1D4ED8"/>
+            <stop offset="100%" stop-color="#4338CA"/>
+        </linearGradient>
+
+        <!-- Brillos radiales suaves -->
+        <radialGradient id="glowMsb1" cx="85%" cy="18%" r="48%">
+            <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.52"/>
+            <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="glowMsb2" cx="15%" cy="88%" r="52%">
+            <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42"/>
+            <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+        </radialGradient>
+
+        <!-- Fondo de la ventana de código -->
+        <linearGradient id="editorBgMsb" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#0B1324" stop-opacity="0.96"/>
+            <stop offset="100%" stop-color="#060B16" stop-opacity="0.98"/>
+        </linearGradient>
+
+        <!-- Insignia superior MSBuild -->
+        <linearGradient id="badgeMsb" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3B82F6"/>
+            <stop offset="100%" stop-color="#4F46E5"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Lienzo base -->
+    <rect x="0" y="0" width="540" height="540" rx="32" fill="url(#bgMsb)"/>
+    <rect x="0" y="0" width="540" height="540" rx="32" fill="url(#glowMsb1)"/>
+    <rect x="0" y="0" width="540" height="540" rx="32" fill="url(#glowMsb2)"/>
+
+    <!-- Geometría sutil -->
+    <circle cx="475" cy="72" r="92" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+    <circle cx="475" cy="72" r="62" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <circle cx="65" cy="485" r="85" fill="#FFFFFF" fill-opacity="0.06"/>
+
+    <!-- Cabecera -->
+    <g transform="translate(36, 36)">
+        <!-- Insignia de compilación (cubo / engranaje estilizado) -->
+        <rect x="0" y="0" width="84" height="84" rx="22" fill="url(#badgeMsb)" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.5"/>
+        <polygon points="42,18 64,30 64,54 42,66 20,54 20,30" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+        <polyline points="20,30 42,42 64,30" fill="none" stroke="#93C5FD" stroke-width="2.5" stroke-linejoin="round"/>
+        <line x1="42" y1="42" x2="42" y2="66" stroke="#93C5FD" stroke-width="2.5"/>
+
+        <!-- Título y subtítulo -->
+        <text x="104" y="34" fill="#FFFFFF" font-size="26" font-weight="800" letter-spacing="-0.3">Compilación MSBuild</text>
+        <text x="104" y="60" fill="#DBEAFE" font-size="14.5" font-weight="500">Automatización · Empaquetado SDK</text>
+
+        <!-- Píldoras -->
+        <rect x="104" y="70" width="136" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.18"/>
+        <text x="172" y="86" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">MSBuild 18.9.25</text>
+
+        <rect x="248" y="70" width="110" height="24" rx="12" fill="#D70A53" fill-opacity="0.9"/>
+        <text x="303" y="86" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">Debian 13.8</text>
+    </g>
+
+    <!-- Ventana de código -->
+    <g transform="translate(36, 154)">
+        <rect x="0" y="0" width="468" height="292" rx="20" fill="url(#editorBgMsb)" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5"/>
+        <path d="M 0 20 Q 0 0 20 0 L 448 0 Q 468 0 468 20 L 468 48 L 0 48 Z" fill="#13203B"/>
+        <line x1="0" y1="48" x2="468" y2="48" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
+
+        <!-- Pingüino Debian -->
+        <g transform="translate(16, 9)">
+            <ellipse cx="15" cy="17" rx="10" ry="12" fill="#111827" stroke="#94A3B8" stroke-width="1"/>
+            <ellipse cx="15" cy="18.5" rx="6.5" ry="8.5" fill="#F8FAFC"/>
+            <circle cx="12.5" cy="10.5" r="2" fill="#FFFFFF"/>
+            <circle cx="17.5" cy="10.5" r="2" fill="#FFFFFF"/>
+            <circle cx="12.8" cy="10.5" r="1" fill="#0F172A"/>
+            <circle cx="17.2" cy="10.5" r="1" fill="#0F172A"/>
+            <polygon points="12.5,13 17.5,13 15,16" fill="#F59E0B"/>
+            <ellipse cx="11.5" cy="28.5" rx="3.2" ry="1.6" fill="#F59E0B"/>
+            <ellipse cx="18.5" cy="28.5" rx="3.2" ry="1.6" fill="#F59E0B"/>
+            <circle cx="26" cy="8" r="4.5" fill="#D70A53"/>
+            <path d="M 26 6.2 C 27.5 6.2, 28 8.5, 26.2 9.3 C 24.8 9.8, 24.3 8, 25.5 7.4" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round"/>
+        </g>
+
+        <!-- Leyenda de barra -->
+        <text x="56" y="29" fill="#BFDBFE" font-size="13.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Proyecto.csproj - MSBuild 18.9.25</text>
+        <circle cx="446" cy="24" r="5" fill="#10B981"/>
+
+        <!-- Números de línea -->
+        <g fill="#64748B" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="end">
+            <text x="32" y="88">1</text>
+            <text x="32" y="118">2</text>
+            <text x="32" y="148">3</text>
+            <text x="32" y="178">4</text>
+            <text x="32" y="208">5</text>
+            <text x="32" y="238">6</text>
+        </g>
+        <line x1="44" y1="68" x2="44" y2="256" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+        <!-- Código XML de .csproj -->
+        <g font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+            <text x="56" y="88">
+                <tspan fill="#94A3B8">&lt;</tspan><tspan fill="#38BDF8" font-weight="700">Project</tspan><tspan fill="#94A3B8"> </tspan><tspan fill="#FBBF24">Sdk</tspan><tspan fill="#E2E8F0">=</tspan><tspan fill="#34D399">"Microsoft.NET.Sdk"</tspan><tspan fill="#94A3B8">&gt;</tspan>
+            </text>
+            <text x="72" y="118">
+                <tspan fill="#94A3B8">&lt;</tspan><tspan fill="#38BDF8" font-weight="700">PropertyGroup</tspan><tspan fill="#94A3B8">&gt;</tspan>
+            </text>
+            <text x="88" y="148">
+                <tspan fill="#94A3B8">&lt;</tspan><tspan fill="#C084FC">TargetFramework</tspan><tspan fill="#94A3B8">&gt;</tspan><tspan fill="#F8FAFC" font-weight="700">net10.0</tspan><tspan fill="#94A3B8">&lt;/</tspan><tspan fill="#C084FC">TargetFramework</tspan><tspan fill="#94A3B8">&gt;</tspan>
+            </text>
+            <text x="88" y="178">
+                <tspan fill="#94A3B8">&lt;</tspan><tspan fill="#C084FC">LangVersion</tspan><tspan fill="#94A3B8">&gt;</tspan><tspan fill="#FACC15" font-weight="700">14</tspan><tspan fill="#94A3B8">&lt;/</tspan><tspan fill="#C084FC">LangVersion</tspan><tspan fill="#94A3B8">&gt;</tspan>
+            </text>
+            <text x="72" y="208">
+                <tspan fill="#94A3B8">&lt;/</tspan><tspan fill="#38BDF8" font-weight="700">PropertyGroup</tspan><tspan fill="#94A3B8">&gt;</tspan>
+            </text>
+            <text x="56" y="238">
+                <tspan fill="#94A3B8">&lt;/</tspan><tspan fill="#38BDF8" font-weight="700">Project</tspan><tspan fill="#94A3B8">&gt;</tspan>
+            </text>
+        </g>
+    </g>
+
+    <!-- Pie -->
+    <g transform="translate(36, 468)">
+        <rect x="0" y="0" width="468" height="38" rx="12" fill="#0B1324" fill-opacity="0.5" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+        <text x="18" y="24" fill="#EFF6FF" font-size="13" font-weight="600">GNU/Linux · Debian 13.8 (Trixie)</text>
+        <text x="450" y="24" text-anchor="end" fill="#93C5FD" font-size="13" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">dotnet build · Release</text>
+    </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="28" role="img" aria-label="OS: DEBIAN 13.8">
+  <rect width="38" height="28" fill="#555555"/>
+  <rect x="38" width="98" height="28" fill="#A81D33"/>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
+    <text x="19" y="18">OS</text>
+    <text x="87" y="18" font-weight="bold">DEBIAN 13.8</text>
+  </g>
+</svg>
